@@ -60,7 +60,7 @@ XMPP is an open XML technology for real-time communication, which powers a wide 
 * [Ejabberd](https://www.ejabberd.im/) - Distributed fault-tolerant Jabber server which is mainly written in Erlang.
 * [Jabberd2](http://jabberd2.org/) - Next generation of the jabberd project, c++.
 * [Metronome](https://metronome.im/) - Fork of Prosody server, more complete with a dual license.
-* [MongooseIM](https://github.com/esl/MongooseIM) ⭐ 1,759 | 🐛 41 | 🌐 Erlang | 📅 2026-11-27 - XMPP server at the core of an Instant Messaging platform
+* [MongooseIM](https://github.com/esl/MongooseIM) ⭐ 1,759 | 🐛 42 | 🌐 Erlang | 📅 2026-11-29 - XMPP server at the core of an Instant Messaging platform
 * [Openfire](https://www.igniterealtime.org/projects/openfire/) - XMPP server written in Java.
 * [Prosody](https://prosody.im/) - Lightweight, open source Jabber server, written in Lua.
 * [Snikket](https://snikket.org/) - All-in-one Dockerized easy XMPP solution, including web admin and clients.
@@ -92,7 +92,7 @@ XMPP is an open XML technology for real-time communication, which powers a wide 
 
 ## Tools
 
-* [xmpp-console](https://github.com/pasis/xmppconsole) ⭐ 22 | 🐛 0 | 🌐 C | 📅 2020-10-18 - Send raw XMPP stanzas and display streams.
+* [xmpp-console](https://github.com/pasis/xmppconsole) ⭐ 23 | 🐛 0 | 🌐 C | 📅 2020-10-18 - Send raw XMPP stanzas and display streams.
 * [omemo-utils](https://github.com/wstrm/omemo-utils) ⭐ 9 | 🐛 1 | 🌐 C | 📅 2026-05-12 - Utilities for OMEMO media sharing.
 * [Cloud Seeder](https://ipv6.rs/cloudseeder) - 1-click installer and maintenance suite to run an XMPP server on your Windows, MacOS or Linux computer.
 * [xmpp-dns](https://salsa.debian.org/mdosch/xmpp-dns) - A CLI tool to check XMPP SRV records.
@@ -124,4 +124,4 @@ To the extent possible under law, [Rafal Zawadzki](https://bluszcz.net) has waiv
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

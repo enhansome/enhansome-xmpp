@@ -410,7 +410,7 @@
             "open_issues": 0,
             "owner": "xmppo",
             "repo": "xmppconsole",
-            "stars": 22,
+            "stars": 23,
             "topics": [
               "jabber",
               "xmpp"
@@ -506,7 +506,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:51:25.146Z",
+    "last_updated": "2026-11-29T23:11:57.131Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of delightful XMPP related resources.",
