@@ -460,7 +460,7 @@
             "language": "PHP",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-26T20:57:31Z",
-            "open_issues": 44,
+            "open_issues": 45,
             "owner": "movim",
             "repo": "movim",
             "stars": 2083,
@@ -506,7 +506,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:11:57.131Z",
+    "last_updated": "2026-12-01T07:47:41.657Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of delightful XMPP related resources.",
