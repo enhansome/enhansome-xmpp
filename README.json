@@ -16,10 +16,10 @@
             "language": "Vala",
             "license": "GPL-3.0",
             "last_commit": "2026-11-11T15:52:11Z",
-            "open_issues": 690,
+            "open_issues": 691,
             "owner": "dino",
             "repo": "dino",
-            "stars": 2509,
+            "stars": 2510,
             "topics": [
               "chat",
               "dino",
@@ -459,7 +459,7 @@
             "id": 37983532,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-26T20:57:31Z",
+            "last_commit": "2026-12-02T06:54:58Z",
             "open_issues": 45,
             "owner": "movim",
             "repo": "movim",
@@ -506,7 +506,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:47:41.657Z",
+    "last_updated": "2026-12-02T14:29:49.196Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of delightful XMPP related resources.",
